@@ -1,0 +1,31 @@
+.div{
+    height: 500px;
+    width: 200px;
+    background-color: black;
+}
+.aqua{
+    color: aqua;
+}
+.yellowgreen{
+    color: yellowgreen;
+}
+.yellow{
+    color: yellow;
+}
+.blueviolet{
+    color: blueviolet;
+}
+.red{
+    color: red;
+}
+.c{
+    width: 55px;
+    border-color: green;
+}
+.white{
+    color: aliceblue
+}
+.back{
+    background-color: black;
+    text-align: center;
+}
